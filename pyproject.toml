@@ -7,10 +7,13 @@ authors = [
     { name = "ABhatta92", email = "abhiroop2792@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "mcp[cli]>=2.4.0",
+    "pandas>=3.1.2",
+]
 
 [project.scripts]
-mcp-connector = "mcp_connector:main"
+mcp-connector = "mcp_connector.app.main:main"
 
 [build-system]
 requires = ["uv_build>=0.13.7,<0.14.0"]

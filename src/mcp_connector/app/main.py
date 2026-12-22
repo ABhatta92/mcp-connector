@@ -1,5 +1,10 @@
+from mcp.server.mcpserver import MCPServer
+
+mcp = MCPServer("MCP Connector")
+
+
 def main():
-    print("Hello from Omni MCP!")
+    print("MCP Connector initialized")
 
 
 if __name__ == "__main__":
